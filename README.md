@@ -1,4 +1,4 @@
-# Database Projects
+# SQLite & Python Projects
 
 A collection of my projects involving SQL, SQLite and database integration with Python.
 
